@@ -1,0 +1,10 @@
+Levels: 2
+Rows: 5
+Columns: 5
+Spaces: 75
+Exits: 2
+2 LEFT SOUTH
+3 RIGHT NORTH
+
+Cars:
+2008 Ford Escape: Level: 2, Row: 2, Column: 2

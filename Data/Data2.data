@@ -1,0 +1,15 @@
+Levels: 2
+Rows: 5
+Columns: 5
+Spaces: 75
+Exits: 2
+2 LEFT SOUTH
+3 RIGHT NORTH
+
+Cars:
+Joenathan: Level: 2, Row: 1, Column: 2
+Johnathan: Level: 2, Row: 1, Column: 3
+Jeremy: Level: 2, Row: 2, Column: 1
+Juan Carlos III: Level: 2, Row: 2, Column: 2
+Julian: Level: 2, Row: 2, Column: 3
+Joenathan: Level: 2, Row: 3, Column: 2
